@@ -43,21 +43,19 @@ const projects = [
     type: 'Android App',
     summary:
       'A native Android music player that brings local files and online music into one library, ' +
-      'with synced lyrics, playlists, metadata repair and lightweight on-device recommendations.',
+      'with synced lyrics, playlists and recommendations of new songs based on what you like.',
     highlights: [
-      'Kotlin, Jetpack Compose and Material 3 in an MVVM architecture split into data, playback and UI layers. Media3 (ExoPlayer + MediaSession) handles background playback, notification and Bluetooth controls; the release APK is about 7 MB.',
-      'One queue and one library for local and online tracks: favorites, play history and playlists that survive file moves and media-library rebuilds, with JSON backup and M3U8 import/export.',
-      'Synced LRC lyrics with translations, also shown line by line on Bluetooth car displays. Lyrics and album art are matched automatically, but conservatively: candidates are checked against the track length, when tags are unreliable it skips rather than guessing wrong, and garbled tags (such as GBK mojibake) can be repaired in the app.',
-      'Plays MP3, FLAC, ALAC, AAC, OGG, Opus and WAV natively, plus APE through a trimmed-down FFmpeg build loaded over JNI.',
-      'Easy on the network: a whole-song playback cache, request throttling and persistent caches let songs that have been played once replay offline.',
-      'Private by design: all data stays in app-private storage and uninstalling leaves nothing behind. The interface is available in English and Simplified Chinese.',
-      'Covered by more than 330 JVM unit tests, including Room database migration tests run with Robolectric.',
+      'Kotlin, Jetpack Compose and Media3 in an MVVM architecture, with background playback and notification and Bluetooth controls. The release APK is about 7 MB, and APE files play through a trimmed-down FFmpeg build over JNI.',
+      'Playlists mix local and online tracks and survive file moves and media-library rebuilds. Online songs can be cached for offline replay or downloaded.',
+      "Recommends songs you haven't heard: your favorites seed similar-song lookups on QQ Music and YouTube Music, and each source is scored by how you react to its picks.",
+      'Synced lyrics with translations, also shown on Bluetooth car displays. Lyrics and album art are matched conservatively, checked against track length, and garbled tags can be repaired.',
+      'Stays within an API limit of 50 requests per 5 minutes using a prioritized request gate; covered by more than 400 JVM unit tests.',
     ],
     notice: {
       title: 'Availability',
       text: "Online music is sourced through some unconventional means, so I can't publish the app. If you know me in real life, feel free to ask me for a test build.",
     },
-    tech: ['Kotlin', 'Jetpack Compose', 'Media3', 'Room', 'Koin', 'Retrofit', 'Coil', 'FFmpeg (JNI)'],
+    tech: ['Kotlin', 'Jetpack Compose', 'Media3', 'Room', 'FFmpeg (JNI)'],
     cover: { src: '/assets/projects/lyra.png', fit: 'contain' },
     video: {
       src: '/assets/projects/lyra-demo-sound.mp4',
