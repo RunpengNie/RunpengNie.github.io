@@ -47,9 +47,9 @@ const projects = [
     highlights: [
       'Kotlin, Jetpack Compose and Media3 in an MVVM architecture, with background playback and notification and Bluetooth controls. The release APK is about 7 MB, and APE files play through a trimmed-down FFmpeg build over JNI.',
       'Playlists mix local and online tracks and survive file moves and media-library rebuilds. Online songs can be cached for offline replay or downloaded.',
-      "Recommends songs you haven't heard: your favorites seed similar-song lookups on QQ Music and YouTube Music, and each source is scored by how you react to its picks.",
+      "Recommends songs you haven't heard: your favorites seed similar-song lookups, and each source is scored by how you react to its picks.",
       'Synced lyrics with translations, also shown on Bluetooth car displays. Lyrics and album art are matched conservatively, checked against track length, and garbled tags can be repaired.',
-      'Stays within an API limit of 50 requests per 5 minutes using a prioritized request gate; covered by more than 400 JVM unit tests.',
+      'Covered by more than 400 JVM unit tests, including Room database migration tests.',
     ],
     notice: {
       title: 'Availability',
